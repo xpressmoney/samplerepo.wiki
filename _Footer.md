@@ -1,0 +1,1 @@
+Copyright © 2014 by Xpress Money Services Ltd.
